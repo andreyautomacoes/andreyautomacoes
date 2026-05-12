@@ -1,16 +1,32 @@
-## Hi there 👋
+# Olá, eu sou Andrey Dalcanali
 
-<!--
-**andreyautomacoes/andreyautomacoes** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Trabalho com automações usando n8n, Supabase, Redis, OpenAI e integrações via WhatsApp.
 
-Here are some ideas to get you started:
+Tenho focado em projetos práticos envolvendo IA aplicada, organização de dados, atendimento automatizado, memória conversacional e integração entre APIs.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Principais tecnologias
+
+- n8n
+- Supabase
+- Redis
+- OpenAI
+- Evolution API
+- WhatsApp APIs
+- Docker/VPS
+- SQL
+- JavaScript em Code Nodes
+
+## Projetos em destaque
+
+### Portfólio de Automações com IA
+
+Repositório com projetos sanitizados de automação, incluindo:
+
+- Assistente de atendimento jurídico via WhatsApp
+- Automação para organização de planos fitness/nutrição
+- Second Brain para memórias de estudo
+
+Repositório:
+
+```txt
+portfolio-automacoes-ai
